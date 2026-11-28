@@ -1,9 +1,0 @@
-
-## Interface: 16001
-## Title: Down-Press Cast
-## Notes: Toggle action button activation between key-down (DPC Default) and key-up (WoW Default).
-## Author: Frozdy (Idea), GPT (Code)
-## Version: 1.0.0
-## DefaultState: enabled
-
-DownPressCast.lua
