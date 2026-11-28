@@ -24,7 +24,7 @@ Default: Yes (key-down).
 ## Installation
 
 1. Download or clone this repository (follow step after step from 4).
-2. Download it through CurseForge (Open or extract the comntents of the .zip file into the folder detailed in step 5).
+2. Download it through CurseForge (Open or extract the contents of the .zip file into the folder detailed in step 5).
 3. Download and install it through the CurseForge App (then you can jump to step 6).
 4. Open the DownPressCast folder.
 5. Copy the DownPressCast folder into:
